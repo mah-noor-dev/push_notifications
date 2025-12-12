@@ -1,0 +1,33 @@
+name: push_notifications
+description: "A Flutter Student Management System with Firebase"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.5.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Firebase Core
+  firebase_core: ^3.0.0
+
+  # Firestore Database
+  cloud_firestore: ^5.0.0
+
+  # GetX State Management
+  get: ^4.6.6
+
+  # Google Fonts
+  google_fonts: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
